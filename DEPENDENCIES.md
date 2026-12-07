@@ -41,8 +41,10 @@ otra máquina puede impedir que un efecto cargue.
 
 Si una actualización elimina los bordes y las esquinas redondeadas, comprueba si
 KWin rechaza `kwin4_effect_shapecorners` por estar compilado para otra versión.
-En KWin 6.8.3 se verificó `kwin-effect-rounded-corners` 0.11.0 reconstruido
-localmente como `0.11.0-1.2`; reinstalar un paquete compilado para 6.8.2 no basta.
+En KWin 6.8.4 se verificó `kwin-effect-rounded-corners` 0.11.0 reconstruido
+localmente como `0.11.0-1.3`; reinstalar un paquete compilado para 6.8.3 no basta.
+Puede requerir otra reconstrucción incluso tras actualizar solo la versión de parche
+de KWin. Los ajustes de radio, grosor y colores no necesitan restaurarse por ese error.
 Tras instalar una compilación compatible, carga solo el efecto, sin recargar Krohnkite:
 
 ```bash
